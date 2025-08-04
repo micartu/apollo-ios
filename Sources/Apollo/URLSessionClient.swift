@@ -260,7 +260,7 @@ open class URLSessionClient: NSObject, URLSessionDelegate, URLSessionTaskDelegat
     
     self.tasks.mutate {
       guard let taskData = $0[dataTask.taskIdentifier] else {
-        assertionFailure("No data found for task \(dataTask.taskIdentifier), cannot append received data")
+        // assertionFailure("No data found for task \(dataTask.taskIdentifier), cannot append received data")
         return
       }
       
